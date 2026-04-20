@@ -1,0 +1,155 @@
+/* Pretendard - loaded via <link> in layout.tsx to keep @import order valid */
+@import "tailwindcss";
+
+@theme {
+  /* === PwC Brand Colors (from Samil Digital Portal design tokens) === */
+  /* Primary - PwC Orange */
+  --color-pwc-primary-100: #fff7e0;
+  --color-pwc-primary-200: #ffd2b3;
+  --color-pwc-primary-300: #ffb27f;
+  --color-pwc-primary-400: #ff8700;
+  --color-pwc-primary-500: #f66d00;
+
+  /* Neutral */
+  --color-pwc-white: #ffffff;
+  --color-pwc-bg-gray: #f9fafb;
+  --color-pwc-gray-100: #f3f4f6;
+  --color-pwc-gray-200: #e5e6e9;
+  --color-pwc-gray-300: #c6c6c8;
+  --color-pwc-gray-400: #a8a8aa;
+  --color-pwc-gray-500: #7f7f82;
+  --color-pwc-gray-600: #5f5f62;
+  --color-pwc-black: #000000;
+  --color-pwc-border: #c6c6c8;
+
+  /* Secondary - Blue */
+  --color-pwc-blue-100: #bedbff;
+  --color-pwc-blue-200: #8ec5ff;
+  --color-pwc-blue-300: #51a2ff;
+  --color-pwc-blue-400: #2b7fff;
+  --color-pwc-blue-500: #193cb8;
+
+  /* Status */
+  --color-pwc-success-bg: #caefcd;
+  --color-pwc-success-text: #20530f;
+  --color-pwc-warning-bg: #fdf09a;
+  --color-pwc-warning-text: #625200;
+  --color-pwc-danger-bg: #fac7ce;
+  --color-pwc-danger-text: #9c1613;
+  --color-pwc-info-bg: #b0e0ff;
+  --color-pwc-info-text: #002f87;
+
+  /* === Typography Tokens === */
+  --font-sans: "Pretendard Variable", Pretendard, "HelveticaNeue", -apple-system,
+    BlinkMacSystemFont, system-ui, Roboto, "Helvetica Neue", "Segoe UI",
+    "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+
+  /* Title */
+  --text-pwc-title1: 36px;
+  --text-pwc-title1--line-height: 44px;
+  --text-pwc-title1--font-weight: 700;
+  --text-pwc-title2: 32px;
+  --text-pwc-title2--line-height: 42px;
+  --text-pwc-title2--font-weight: 700;
+  --text-pwc-title3: 28px;
+  --text-pwc-title3--line-height: 38px;
+  --text-pwc-title3--font-weight: 600;
+  --text-pwc-title4: 24px;
+  --text-pwc-title4--line-height: 34px;
+  --text-pwc-title4--font-weight: 600;
+
+  /* SubTitle */
+  --text-pwc-subTitle1: 18px;
+  --text-pwc-subTitle1--line-height: 28px;
+  --text-pwc-subTitle1--font-weight: 600;
+  --text-pwc-subTitle2: 16px;
+  --text-pwc-subTitle2--line-height: 26px;
+  --text-pwc-subTitle2--font-weight: 600;
+
+  /* Body */
+  --text-pwc-body: 16px;
+  --text-pwc-body--line-height: 24px;
+  --text-pwc-body--font-weight: 400;
+  --text-pwc-subBody: 12px;
+  --text-pwc-subBody--line-height: 20px;
+  --text-pwc-subBody--font-weight: 400;
+
+  /* Label / Caption / Quote */
+  --text-pwc-label: 14px;
+  --text-pwc-label--line-height: 20px;
+  --text-pwc-label--font-weight: 500;
+  --text-pwc-caption: 12px;
+  --text-pwc-caption--line-height: 18px;
+  --text-pwc-caption--font-weight: 400;
+  --text-pwc-quote: 16px;
+  --text-pwc-quote--line-height: 26px;
+  --text-pwc-quote--font-weight: 400;
+  --text-pwc-badge: 12px;
+  --text-pwc-badge--line-height: 16px;
+  --text-pwc-badge--font-weight: 400;
+
+  /* Button */
+  --text-pwc-btn-lg: 18px;
+  --text-pwc-btn-lg--line-height: 24px;
+  --text-pwc-btn-lg--font-weight: 600;
+  --text-pwc-btn-md: 16px;
+  --text-pwc-btn-md--line-height: 22px;
+  --text-pwc-btn-md--font-weight: 500;
+  --text-pwc-btn-sm: 14px;
+  --text-pwc-btn-sm--line-height: 20px;
+  --text-pwc-btn-sm--font-weight: 400;
+}
+
+/* Base resets */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-pwc-white);
+  color: var(--color-pwc-black);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Shared component utilities */
+@layer components {
+  .pwc-container {
+    @apply mx-auto w-full max-w-[1280px] px-5 md:px-8 lg:px-12;
+  }
+
+  .pwc-btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-md
+           bg-pwc-primary-400 px-6 py-3 text-white
+           transition-colors hover:bg-pwc-primary-500 focus:outline-none
+           focus-visible:ring-2 focus-visible:ring-pwc-primary-500
+           focus-visible:ring-offset-2;
+    font-size: var(--text-pwc-btn-md);
+    line-height: var(--text-pwc-btn-md--line-height);
+    font-weight: var(--text-pwc-btn-md--font-weight);
+  }
+
+  .pwc-btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-md
+           border border-pwc-border bg-white px-6 py-3 text-pwc-black
+           transition-colors hover:bg-pwc-gray-100 focus:outline-none
+           focus-visible:ring-2 focus-visible:ring-pwc-primary-400
+           focus-visible:ring-offset-2;
+    font-size: var(--text-pwc-btn-md);
+    line-height: var(--text-pwc-btn-md--line-height);
+    font-weight: var(--text-pwc-btn-md--font-weight);
+  }
+
+  .pwc-card {
+    @apply rounded-lg border border-pwc-border bg-white p-6
+           shadow-sm transition-all hover:shadow-md;
+  }
+
+  .pwc-input {
+    @apply w-full rounded-md border border-pwc-border bg-white
+           px-4 py-3 text-pwc-body text-pwc-black placeholder:text-pwc-gray-400
+           transition-colors focus:border-pwc-primary-400
+           focus:outline-none focus:ring-2 focus:ring-pwc-primary-400/20;
+  }
+}
