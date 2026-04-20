@@ -1,0 +1,313 @@
+{
+  "version": "3.0",
+  "lastUpdated": "2026-04-20T05:15:14.078Z",
+  "activeFeatures": [
+    "site",
+    "[slug]",
+    "request",
+    "case-studies",
+    "about",
+    "contact"
+  ],
+  "primaryFeature": "site",
+  "features": {
+    "site": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-04-20T02:49:38.391Z",
+        "lastUpdated": "2026-04-20T05:15:14.075Z"
+      },
+      "lastFile": "c:\\Users\\mkye001\\Desktop\\AX node\\axn marketing\\site\\src\\app\\page.tsx"
+    },
+    "[slug]": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-04-20T02:55:07.655Z",
+        "lastUpdated": "2026-04-20T02:55:07.655Z"
+      },
+      "lastFile": "c:\\Users\\mkye001\\Desktop\\AX node\\axn marketing\\site\\src\\app\\solutions\\[slug]\\page.tsx"
+    },
+    "request": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-04-20T02:55:31.667Z",
+        "lastUpdated": "2026-04-20T02:56:31.426Z"
+      },
+      "lastFile": "c:\\Users\\mkye001\\Desktop\\AX node\\axn marketing\\site\\src\\app\\request\\page.tsx"
+    },
+    "case-studies": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-04-20T02:57:13.297Z",
+        "lastUpdated": "2026-04-20T02:57:13.297Z"
+      },
+      "lastFile": "c:\\Users\\mkye001\\Desktop\\AX node\\axn marketing\\site\\src\\app\\case-studies\\page.tsx"
+    },
+    "about": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-04-20T02:57:30.005Z",
+        "lastUpdated": "2026-04-20T02:57:30.005Z"
+      },
+      "lastFile": "c:\\Users\\mkye001\\Desktop\\AX node\\axn marketing\\site\\src\\app\\about\\page.tsx"
+    },
+    "contact": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-04-20T02:57:57.982Z",
+        "lastUpdated": "2026-04-20T02:57:57.982Z"
+      },
+      "lastFile": "c:\\Users\\mkye001\\Desktop\\AX node\\axn marketing\\site\\src\\app\\contact\\page.tsx"
+    }
+  },
+  "pipeline": {
+    "currentPhase": 1,
+    "level": "Dynamic",
+    "phaseHistory": []
+  },
+  "session": {
+    "startedAt": "2026-04-20T01:35:19.022Z",
+    "onboardingCompleted": false,
+    "lastActivity": "2026-04-20T05:15:14.078Z"
+  },
+  "history": [
+    {
+      "timestamp": "2026-04-20T02:49:38.394Z",
+      "feature": "site",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-20T02:50:39.507Z",
+      "feature": "site",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-20T02:50:58.697Z",
+      "feature": "site",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-20T02:51:18.478Z",
+      "feature": "site",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-20T02:51:36.517Z",
+      "feature": "site",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-20T02:53:15.060Z",
+      "feature": "site",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-20T02:55:07.657Z",
+      "feature": "[slug]",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-20T02:55:31.669Z",
+      "feature": "request",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-20T02:56:05.910Z",
+      "feature": "request",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-20T02:56:31.428Z",
+      "feature": "request",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-20T02:57:13.298Z",
+      "feature": "case-studies",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-20T02:57:30.008Z",
+      "feature": "about",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-20T02:57:57.984Z",
+      "feature": "contact",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-20T03:01:00.997Z",
+      "feature": "site",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-20T04:16:21.324Z",
+      "feature": "site",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-20T04:16:35.419Z",
+      "feature": "site",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-20T04:18:52.889Z",
+      "feature": "site",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-20T04:19:04.843Z",
+      "feature": "site",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-20T04:19:16.264Z",
+      "feature": "site",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-20T04:19:36.476Z",
+      "feature": "site",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-20T04:19:54.585Z",
+      "feature": "site",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-20T04:23:30.226Z",
+      "feature": "site",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-20T04:25:30.022Z",
+      "feature": "site",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-20T04:30:58.485Z",
+      "feature": "site",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-20T04:37:35.352Z",
+      "feature": "site",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-20T04:48:36.290Z",
+      "feature": "site",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-20T04:48:58.255Z",
+      "feature": "site",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-20T04:53:31.240Z",
+      "feature": "site",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-20T04:54:12.262Z",
+      "feature": "site",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-20T04:58:49.467Z",
+      "feature": "site",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-20T04:59:46.371Z",
+      "feature": "site",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-20T05:15:14.077Z",
+      "feature": "site",
+      "phase": "do",
+      "action": "updated"
+    }
+  ],
+  "stateMachine": {
+    "defaultWorkflow": "default",
+    "activeWorkflows": {},
+    "totalTransitions": 0
+  },
+  "automation": {
+    "globalLevel": 2,
+    "trustScore": 40,
+    "pendingApprovals": 0,
+    "lastGateResult": null
+  },
+  "team": {
+    "enabled": true,
+    "stateFile": ".bkit/runtime/agent-state.json",
+    "eventsFile": ".bkit/runtime/agent-events.jsonl"
+  }
+}
